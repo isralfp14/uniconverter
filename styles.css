@@ -1,0 +1,162 @@
+/* Ajustes principales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+:root {
+    --bg: #f5f5f4;
+    --card-bg: #ffffff;
+    --card-border: #e2e2dd;
+    --text: #111111;
+
+    /* Colores de titulo */
+    --c-title-one: #e71010;
+    --c-title-two: #0c31b8;
+
+    /* Colores de cards */
+    --c-length: #e11d48;
+    --c-mass: #ea580c;
+    --c-temperature: #d97706;
+    --c-volume: #0891b2;
+    --c-area: #16a34a;
+    --c-time: #7c3aed;
+    --c-currency: #059669;
+    --c-speed: #8c1da2;
+    --c-storage: #2b9102;
+    --c-transfer-rate: #23568d;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: "Inter", monospace;
+}
+
+
+.numeric-value {
+    font-variant-numeric: tabular-nums;
+}
+
+/* ============ HEADER ============= */
+
+.header {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.logo {
+    font-size: 20px;
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo svg {
+    width: 3rem;
+    height: 3rem;
+}
+
+.logo span {
+    font-size: 3rem;
+}
+
+.logo .title-one {
+    color: var(--c-title-one);
+}
+
+.logo .title-two {
+    color: var(--c-title-two);
+}
+
+/* ============ MAIN ============= */
+
+.popular {
+    max-width: 1100px;
+    margin: 3rem auto 0;
+    padding: 0 1rem;
+}
+
+.section-title {
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: left;
+    margin-left: 0.6rem;
+}
+
+.converters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 1.25rem;
+    margin: 1rem auto;
+}
+
+.card {
+    flex: 0 0 180px;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 16px;
+    text-decoration: none;
+    text-align: center;
+    color: var(--accent);
+    font-weight: 600;
+    transition: transform .15s, box-shadow .15s;
+    font-family: "JetBrains Mono", monospace;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+.card svg {
+    width: 56px;
+    height: 56px;
+}
+
+
+.card--length {
+    --accent: var(--c-length);
+}
+
+.card--mass {
+    --accent: var(--c-mass);
+}
+
+.card--temperature {
+    --accent: var(--c-temperature);
+}
+
+.card--volume {
+    --accent: var(--c-volume);
+}
+
+.card--area {
+    --accent: var(--c-area);
+}
+
+.card--time {
+    --accent: var(--c-time);
+}
+
+.card--currency {
+    --accent: var(--c-currency);
+}
+
+.card--storage {
+    --accent: var(--c-storage);
+}
+
+.card--speed {
+    --accent: var(--c-speed);
+}
+
+.card--transfer-rate {
+    --accent: var(--c-transfer-rate);
+}

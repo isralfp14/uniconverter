@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniConverter | Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="logo"><span class="title-one">Uni</span><span class="title-two">Converter</span> <svg
+                xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-arrow-left-right preview-icon">
+                <path d="M8 3 4 7l4 4" />
+                <path d="M4 7h16" />
+                <path d="m16 21 4-4-4-4" />
+                <path d="M20 17H4" />
+            </svg></h1>
+    </header>
+    <main>
+        <section class="popular">
+            <h2 class="section-title">Más populares</h2>
+            <div class="converters">
+                <!-- Principales conversores -->
+                <a href="converters/length.html" class="card card--length">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-ruler-dimension-line preview-icon">
+                        <path d="M10 15v-3" />
+                        <path d="M14 15v-3" />
+                        <path d="M18 15v-3" />
+                        <path d="M2 8V4" />
+                        <path d="M22 6H2" />
+                        <path d="M22 8V4" />
+                        <path d="M6 15v-3" />
+                        <rect x="2" y="12" width="20" height="8" rx="2" />
+                    </svg>
+                    <span>Longitud</span>
+                </a>
+                <a href="converters/mass.html" class="card card--mass">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-weight preview-icon">
+                        <circle cx="12" cy="5" r="3" />
+                        <path
+                            d="M6.5 8a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8Z" />
+                    </svg>
+                    <span>Masa</span>
+                </a>
+                <a href="converters/temperature.html" class="card card--temperature">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-thermometer preview-icon">
+                        <path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0" />
+                    </svg>
+                    <span>Temperatura</span>
+                </a>
+                <a href="converters/volume.html" class="card card--volume">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-cuboid preview-icon">
+                        <path d="M10 22v-8" />
+                        <path d="M2.336 8.89 10 14l11.715-7.029" />
+                        <path
+                            d="M22 14a2 2 0 0 1-.971 1.715l-10 6a2 2 0 0 1-2.138-.05l-6-4A2 2 0 0 1 2 16v-6a2 2 0 0 1 .971-1.715l10-6a2 2 0 0 1 2.138.05l6 4A2 2 0 0 1 22 8z" />
+                    </svg>
+                    <span>Volumen</span>
+                </a>
+                <a href="converters/area.html" class="card card--area">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-triangle-right preview-icon">
+                        <path d="M22 18a2 2 0 0 1-2 2H3c-1.1 0-1.3-.6-.4-1.3L20.4 4.3c.9-.7 1.6-.4 1.6.7Z" />
+                    </svg>
+                    <span>Área</span>
+                </a>
+                <a href="converters/time.html" class="card card--time">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-hourglass preview-icon">
+                        <path d="M5 22h14" />
+                        <path d="M5 2h14" />
+                        <path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22" />
+                        <path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2" />
+                    </svg>
+                    <span>Tiempo</span>
+                </a>
+                <a href="converters/currency.html" class="card card--currency">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-circle-euro preview-icon">
+                        <path d="M15 9.4a4 4 0 1 0 0 5.2" />
+                        <path d="M7 12h5" />
+                        <circle cx="12" cy="12" r="10" />
+                    </svg>
+                    <span>Divisa</span>
+                </a>
+                <a href="converters/speed.html" class="card card--speed">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-gauge preview-icon">
+                        <path d="m12 14 4-4" />
+                        <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+                    </svg>
+                    <span>Velocidad</span>
+                </a>
+                <a href="converters/storage.html" class="card card--storage">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-database preview-icon">
+                        <ellipse cx="12" cy="5" rx="9" ry="3" />
+                        <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                        <path d="M3 12a9 3 0 0 0 18 0" />
+                    </svg>
+                    <span>Almacenamiento digital</span>
+                </a>
+                <a href="converters/transfer_rate.html" class="card card--transfer-rate">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-wifi preview-icon">
+                        <path d="M12 20h.01" />
+                        <path d="M2 8.82a15 15 0 0 1 20 0" />
+                        <path d="M5 12.859a10 10 0 0 1 14 0" />
+                        <path d="M8.5 16.429a5 5 0 0 1 7 0" />
+                    </svg>
+                    <span>Transferencia de datos</span>
+                </a>
+            </div>
+        </section>
+
+
+    </main>
+
+
+
+
+
+
+</body>
+
+</html>
