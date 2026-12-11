@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -12,21 +12,24 @@
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
         rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <script src="../js/data/length.js"></script>
+    <script src="../js/data/data.js"></script>
     <script src="../js/converter-box.js"></script>
 </head>
 
 <body class="bg-stone-100 text-neutral-900 min-h-screen" style="font-family: Inter, sans-serif">
     <main class="max-w-5xl mx-auto px-4 pt-12">
-        <h1 class="text-3xl sm:text-4xl font-bold text-center">Conversor de longitud</h1>
+        <h1 class="text-3xl sm:text-4xl font-bold text-center" style="color: #e11d48;">Conversor de longitud
+        </h1>
 
         <div id="converter" class="mt-10"></div>
 
         <!-- Espacio reservado para tu idea futura -->
         <section id="extra" class="mt-16 min-h-[240px]"></section>
+
+        <a href="../index.html">← Volver</a>
     </main>
     <script>
-        createConverter('#converter', LENGTH);
+        createConverter('#converter', CONVERTERS.length);
     </script>
 </body>
 
